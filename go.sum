@@ -1,2 +1,4 @@
+golang.design/x/reflect v0.1.1 h1:QbRmioAjtQv6RUWJeAg4Njc8nB/4fC6G+mLzuMqmsSg=
+golang.design/x/reflect v0.1.1/go.mod h1:QXG482h3unP32W/YwIPOc+09bvY447B7T+iLjC/JPcA=
 golang.org/x/sync v0.22.0 h1:SZjpbeLmrCk4xhRSZFNZW5gFUeCeFgjekvI/+gfScek=
 golang.org/x/sync v0.22.0/go.mod h1:9xrNwdLfx4jkKbNva9FpL6vEN7evnE43NNNJQ2LF3+0=
